@@ -13,6 +13,11 @@ If you have any questions, encounter technical issues, or have suggestions for i
 - **How do I use the App?** Focus on your inquiry and follow the on-screen instructions to interact with the Bagua symbols.
 - **Is my data stored?** No, we respect your privacy. All data remains on your local device.
 
+[Privacy policy english ](https://github.com/YueHuLab/BaguaOracle/blob/main/privacy_policy_en.md)
+[隐私政策中文 ](https://github.com/YueHuLab/BaguaOracle/blob/main/privacy_policy_zh.md)
+[server terms english ](https://github.com/YueHuLab/BaguaOracle/blob/main/terms_en.md)
+[服务条款中文](https://github.com/YueHuLab/BaguaOracle/blob/main/terms_zh.md)
+
 ---
 
 ## 中文支持
